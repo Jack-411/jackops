@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jackops — developer notes & services</title>
+<style>
+:root{--bg:#0d1117;--fg:#e6edf3;--mut:#8b949e;--acc:#58a6ff;--card:#161b22;--bd:#30363d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;max-width:760px;margin:0 auto;padding:48px 20px}
+h1{font-size:1.7rem;margin-bottom:4px}
+.sub{color:var(--mut);margin-bottom:36px}
+h2{font-size:1.1rem;margin:32px 0 12px;color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:16px 18px;margin-bottom:12px}
+.card h3{font-size:1rem;margin-bottom:4px}
+.card p{color:var(--mut);font-size:.92rem}
+code{background:#21262d;border-radius:4px;padding:1px 6px;font-size:.88em}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+footer{margin-top:48px;color:var(--mut);font-size:.85rem;border-top:1px solid var(--bd);padding-top:16px}
+</style>
+</head>
+<body>
+<h1>jackops</h1>
+<p class="sub">Self-hosted infrastructure &amp; engineering code — Jack Chen</p>
+
+<p>I'm a materials engineering student who spends most of his time writing software for
+engineering workflows: CAD automation, computational materials science, and the
+self-hosted services that run underneath it all. This domain's root hosts my
+developer notes and dashboards; its subdomains point at the services below.</p>
+
+<h2>What lives here</h2>
+<div class="card">
+  <h3>Homelab dashboard</h3>
+  <p>Status and monitoring for my always-on ARM workstation (NVIDIA GB10) and a small fleet of VPS nodes — uptime, TLS, and service health exposed at <code>/status</code>.</p>
+</div>
+<div class="card">
+  <h3>Inference endpoint</h3>
+  <p>Self-hosted LLM inference (llama.cpp, quantised Qwen checkpoints) served behind the same host, used for research tooling and offline coding agents.</p>
+</div>
+<div class="card">
+  <h3>Private dev services</h3>
+  <p>Git mirrors, CI runners and subscription/config endpoints for my own machines, reached via Cloudflare tunnels on subdomains of this zone (NS-delegated, no public origin ports).</p>
+</div>
+
+<h2>Selected work</h2>
+<div class="card">
+  <h3>build123d parametric CAD</h3>
+  <p>Scripted mechanical design: HVAC/dry-cooler assemblies, pressure vessels and sheet-metal parts generated from parametrised Python, exported to STEP for manufacturing review. <a href="https://github.com/Jack-411">github.com/Jack-411</a></p>
+</div>
+<div class="card">
+  <h3>SolidWorks automation</h3>
+  <p>COM-driven SolidWorks pipelines that batch-build assemblies and export drawings, replacing repetitive GUI work with version-controlled scripts.</p>
+</div>
+<div class="card">
+  <h3>Infrastructure tooling</h3>
+  <p>Ansible/systemd stacks for headless ARM servers: reverse proxies, VPN, monitoring and self-healing watchdogs across UK/US/EU locations.</p>
+</div>
+
+<footer>jackops.is-a.dev · contact via
+<a href="https://github.com/Jack-411">GitHub</a></footer>
+</body>
+</html>
